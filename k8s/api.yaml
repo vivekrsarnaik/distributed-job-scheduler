@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: api
-          image: job-scheduler:v1
+          image: job-scheduler:v2
           imagePullPolicy: Never
           ports:
             - containerPort: 8000

@@ -3,7 +3,7 @@ kind: Deployment
 metadata:
   name: worker
 spec:
-  replicas: 1
+  replicas: 3
   selector:
     matchLabels:
       app: worker
@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: worker
-          image: job-scheduler:v1
+          image: job-scheduler:v2
           imagePullPolicy: Never
           command: ["python", "-m", "worker.worker"]
           envFrom:

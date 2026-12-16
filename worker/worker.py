@@ -5,7 +5,7 @@ from database.db import SessionLocal
 from models.job import Job
 from worker.redis_client import redis_client
 
-WORKER_ID = os.getpid()
+WORKER_ID = os.getenv("HOSTNAME", os.getpid())
 MAX_RETRIES = 3
 DELAYED_QUEUE = "delayed_jobs"
 
